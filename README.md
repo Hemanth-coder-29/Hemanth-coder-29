@@ -1,19 +1,4 @@
-# `<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">`{=html} Hi, I'm Hemanth!
-
-```{=html}
-<p align="center">
-```
-`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Engineering+Student;Full-Stack+Developer;Building+AI+Applications;Open+Source+Enthusiast;Always+Learning+New+Technologies" />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://komarev.com/ghpvc/?username=Hemanth-coder-29&label=Profile%20Views&color=0e75b6&style=flat" />`{=html}
-```{=html}
-</p>
-```
+ Hi, I'm Hemanth!
 
 ------------------------------------------------------------------------
 
@@ -57,7 +42,7 @@ TensorFlow • OpenCV • MediaPipe • LangChain • Ollama • OpenAI API
 
 ### Database
 
-PostgreSQL
+MYSQL
 
 ------------------------------------------------------------------------
 
@@ -86,31 +71,13 @@ Blockchain gaming experiments.
 
 ------------------------------------------------------------------------
 
-## 📊 GitHub Stats
 
-```{=html}
-<p align="center">
-```
-`<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hemanth-coder-29&show_icons=true&theme=tokyonight"/>`{=html}
-`<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemanth-coder-29&layout=compact&theme=tokyonight"/>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://streak-stats.demolab.com?user=Hemanth-coder-29&theme=tokyonight"/>`{=html}
-```{=html}
-</p>
-```
 ## 📈 Activity Graph
 
 [![Hemanth's github activity
 graph](https://github-readme-activity-graph.vercel.app/graph?username=Hemanth-coder-29&theme=tokyo-night)](https://github.com/Hemanth-coder-29)
 
-## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=Hemanth-coder-29&theme=onedark&no-frame=true&row=1)
 
 ------------------------------------------------------------------------
 
